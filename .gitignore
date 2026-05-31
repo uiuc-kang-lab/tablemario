@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets / local config
+.env
+.env.local
+*.pem
+*.key
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Playwright / Selenium cache (browsers download to user home, but just in case)
+.playwright/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AutoGPT vendored intermediate outputs (kept locally, not tracked)
+baselines/autogpt/AutoGPT/original_autogpt/data/agents/
+baselines/autogpt/AutoGPT/original_autogpt/runs/
+baselines/autogpt/AutoGPT/original_autogpt/environment/
+baselines/autogpt/AutoGPT/forge/logs/
+
+# Per-run agent outputs (each baseline writes here; aggregated *_all_results.json is fine to commit if desired)
+baselines/*/results/
+mario/results/
+spectabench/results/
+spectabench/eval_*_results.json

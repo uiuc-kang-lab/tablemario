@@ -1,0 +1,2061 @@
+{
+  "1": {
+    "query": "What are the SNAP redemption patterns for SNAP users in all reports before 2025?",
+    "columns": [
+      "year",
+      "average_number_of_purchase_transactions_per_month_made_with_benefits",
+      "average_spending_per_transaction",
+      "fns_data_sets"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2017,
+        2009,
+        2003
+      ]
+    },
+    "base_url": "https://www.fns.usda.gov/"
+  },
+  "2": {
+    "query": "What are the mortality indicators for all Central Asia countries as of April 2026?",
+    "columns": [
+      "country",
+      "year",
+      "infant_mortality_rate",
+      "under_five_mortality_rate",
+      "pregnancy_related_mortality_ratio",
+      "maternal_mortality_ratio"
+    ],
+    "primary_key": {
+      "country": [
+        "Kazakhstan",
+        "Kyrgyz Republic",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ]
+    },
+    "base_url": "https://www.dhsprogram.com/"
+  },
+  "3": {
+    "query": "For all Central Asia countries, what basic women-related survey metrics are available from the Demographic and Health Surveys (DHS) as of April 2026?",
+    "columns": [
+      "country",
+      "num_survey",
+      "years",
+      "num_women_of_latest_survey",
+      "women_with_secondary_or_higher_education_latest_survey"
+    ],
+    "primary_key": {
+      "country": [
+        "Kazakhstan",
+        "Kyrgyz Republic",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ]
+    },
+    "base_url": "https://www.dhsprogram.com/"
+  },
+  "4": {
+    "query": "For all Asian countries with Performance Monitoring for Action, what are the survey implementation details for round 1?",
+    "columns": [
+      "country",
+      "round",
+      "num_households_selected",
+      "num_eligilble_women",
+      "training_location",
+      "data_analysis_software"
+    ],
+    "primary_key": {
+      "country": [
+        "India",
+        "Indonesia"
+      ]
+    },
+    "base_url": "https://www.pmadata.org/"
+  },
+  "5": {
+    "query": "What is the dataset metadata for datasets related to healthcare?",
+    "columns": [
+      "dataset",
+      "geography",
+      "years",
+      "data_sources",
+      "what_s_in_the_dataset_"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Health Care Services",
+        "Hospitals",
+        "Opthalmologists"
+      ]
+    },
+    "base_url": "https://nanda.isr.umich.edu/"
+  },
+  "6": {
+    "query": "What is the dataset metadata across different years for the Understanding Society studies published between 2022 and 2025?",
+    "columns": [
+      "year",
+      "spatial_units",
+      "observation_units",
+      "observation_unit_location",
+      "population",
+      "method_of_data_collection",
+      "time_dimensions",
+      "sampling_procedures",
+      "data_format",
+      "kind_of_data",
+      "depositor"
+    ],
+    "primary_key": {
+      "year": [
+        2023,
+        2022,
+        2021,
+        2020
+      ]
+    },
+    "base_url": "https://datacatalogue.ukdataservice.ac.uk/"
+  },
+  "7": {
+    "query": "For the climate data records (CDR) product variables, what is the metadata for datasets in the Microwave Sounder in the FCDR satellite?",
+    "columns": [
+      "cdr",
+      "principal_investigator",
+      "citation",
+      "period_of_record",
+      "spatial_coverage",
+      "spatial_resolution"
+    ],
+    "primary_key": {
+      "cdr": [
+        "MSU Brightness Temperature - NOAA CDR",
+        "MW Sounder Humidity Sounding BT CDR",
+        "MW Sounder Temperature Sounding BT - NOAA CDR",
+        "MW Sounder Window Channels BT CDR"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "8": {
+    "query": "What are the World Heritage site details for Armenia\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "property__hectares_",
+      "date_of_inscription"
+    ],
+    "primary_key": {
+      "name": [
+        "Monasteries of Haghpat and Sanahin",
+        "Cathedral and Churches of Echmiatsin and the Archaeological Site of Zvartnots",
+        "Monastery of Geghard and the Upper Azat Valley"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  },
+  "9": {
+    "query": "For all African countries with Performance Monitoring for Action (PMA) surveys, what are the indicator implementation details for round 1?",
+    "columns": [
+      "country",
+      "num_households_selected",
+      "num_eligilble_women",
+      "training_location",
+      "data_analysis_software"
+    ],
+    "primary_key": {
+      "country": [
+        "Burkina Faso",
+        "C\u00f4te d\u2019Ivoire",
+        "Democratic Republic of Congo",
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Niger",
+        "Nigeria",
+        "Uganda"
+      ]
+    },
+    "base_url": "https://www.pmadata.org/"
+  },
+  "10": {
+    "query": "What are the survey administration metrics for the National Fertility Survey in Japan across different rounds?",
+    "columns": [
+      "survey_round",
+      "num_dist_questionaires_single",
+      "num_dist_questionaires_married",
+      "num_district_conducted"
+    ],
+    "primary_key": {
+      "survey_round": [
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7
+      ]
+    },
+    "base_url": "https://www.ipss.go.jp/"
+  },
+  "11": {
+    "query": "Across different years of the LIT Super Sevens Series with available results, what are the top 3 elite women final standings?",
+    "columns": [
+      "year",
+      "first_place_elite_women_team_final_standings",
+      "first_place_elite_women_series_pts",
+      "second_place_elite_women_team_final_standings",
+      "second_place_elite_women_series_pts",
+      "third_place_elite_women_team_final_standings",
+      "third_place_elite_women_series_pts"
+    ],
+    "primary_key": {
+      "year": [
+        2024,
+        2023,
+        2022
+      ]
+    },
+    "base_url": "https://www.supersevensseries.com/"
+  },
+  "12": {
+    "query": "What are the MVP recipient details for each season from the 2010-2011 season to the 2022-2023 season where the MVP recipient played more than 70 games in the season?",
+    "columns": [
+      "season",
+      "most_valuable_player",
+      "most_valuable_player_team_in_the_season",
+      "most_valuable_player_games_played_in_the_season",
+      "most_valuable_player_3p_totals_in_the_season"
+    ],
+    "primary_key": {
+      "season": [
+        "2010-2011",
+        "2012-2013",
+        "2013-2014",
+        "2014-2015",
+        "2015-2016",
+        "2016-2017",
+        "2017-2018",
+        "2018-2019",
+        "2020-2021",
+        "2021-2022"
+      ]
+    },
+    "base_url": "https://www.basketball-reference.com/"
+  },
+  "13": {
+    "query": "What are the women's freestyle event results across different distances at the World Aquatics Championships in 2025?",
+    "columns": [
+      "distance__m_",
+      "rank1_name",
+      "rank1_lane",
+      "rank1_country",
+      "rank1_age",
+      "rank2_name",
+      "rank2_lane",
+      "rank2_country",
+      "rank2_age",
+      "rank3_name",
+      "rank3_lane",
+      "rank3_country",
+      "rank3_age"
+    ],
+    "primary_key": {
+      "distance__m_": [
+        50,
+        100,
+        200,
+        400,
+        800,
+        1500,
+        "4x100",
+        "4x200"
+      ]
+    },
+    "base_url": "https://www.worldaquatics.com/"
+  },
+  "14": {
+    "query": "What are the Winter Olympics statistics from 2010 to 2022 for years when the number of teams exceeded 90?",
+    "columns": [
+      "winter_game",
+      "date",
+      "__athletes",
+      "__teams",
+      "__events"
+    ],
+    "primary_key": {
+      "winter_game": [
+        "BEIJING 2022",
+        "PYEONGCHANG 2018"
+      ]
+    },
+    "base_url": "https://www.olympics.com/"
+  },
+  "15": {
+    "query": "What are the World Heritage site details for Costa Rica\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "property__hectares_",
+      "date_of_inscription"
+    ],
+    "primary_key": {
+      "name": [
+        "Talamanca Range-La Amistad Reserves / La Amistad National Park",
+        "Cocos Island National Park",
+        "Area de Conservaci\u00f3n Guanacaste",
+        "Precolumbian Chiefdom Settlements with Stone Spheres of the Diqu\u00eds"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  },
+  "16": {
+    "query": "What is the dataset metadata for datasets related to internet?",
+    "columns": [
+      "dataset",
+      "geography",
+      "years",
+      "data_sources",
+      "what_s_in_the_dataset_"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Broadband Internet Availability, Speed, and Adoption",
+        "Internet Access",
+        "Libraries"
+      ]
+    },
+    "base_url": "https://nanda.isr.umich.edu/"
+  },
+  "17": {
+    "query": "What are the record details for men\u2019s freestyle swimming in England across different distances in meters?",
+    "columns": [
+      "distance__m_",
+      "long_course_meters_time",
+      "long_course_meters_name",
+      "short_course_meters_time",
+      "short_course_meters_name"
+    ],
+    "primary_key": {
+      "distance__m_": [
+        50,
+        100,
+        200,
+        400,
+        800,
+        1500
+      ]
+    },
+    "base_url": "https://www.swimcloud.com/"
+  },
+  "18": {
+    "query": "What are the HPI changes since 1991 for the states in the atlantic division (including both middle atlantic and south atlantic), and what are their nationwide ranks and values?",
+    "columns": [
+      "state",
+      "rank",
+      "1_quarter",
+      "1_year",
+      "5_year",
+      "since_1991"
+    ],
+    "primary_key": {
+      "state": [
+      "Delaware",
+      "New York",
+      "New Jersey",
+      "Maine",
+      "Rhode Island",
+      "Pennsylvania",
+      "Connecticut",
+      "New Hampshire",
+      "Massachusetts",
+      "Virginia",
+      "South Carolina",
+      "North Carolina",
+      "Maryland",
+      "Georgia",
+      "District of Columbia",
+      "Florida"
+    ]
+    },
+    "base_url": "https://www.fhfa.gov/"
+  },
+  "19": {
+    "query": "What statistics are reported for finance companies' total owned and managed receivables outstanding?",
+    "columns": [
+      "metrics",
+      2024,
+      2019,
+      2014,
+      2009
+    ],
+    "primary_key": {
+      "metrics": [
+      "Total percent change (annual rate)",
+      "Consumer",
+      "Real estate",
+      "Business",
+      "Total flow (annual rate)",
+      "Total outstanding"
+    ]
+    },
+    "base_url": "https://www.federalreserve.gov/"
+  },
+  "20": {
+    "query": "What are the children indicators for all Central Asia countries as of April 2026?",
+    "columns": [
+      "country",
+      "children_stunted",
+      "children_wasted",
+      "children_underweight"
+    ],
+    "primary_key": {
+      "country": [
+        "Kazakhstan",
+        "Kyrgyz Republic",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ]
+    },
+    "base_url": "https://www.dhsprogram.com/"
+  },
+  "21": {
+    "query": "What is the metadata for Sweden\u2019s \u201cstructure business statistics\u201d reports , with date published between 2015 and 2022?",
+    "columns": [
+      "year",
+      "urn",
+      "issn",
+      "date_published"
+    ],
+    "primary_key": {
+      "year": [
+        2020,
+        2018,
+        2015
+      ]
+    },
+    "base_url": "https://www.scb.se/en/"
+  },
+  "22": {
+    "query": "What are the house price index changes since 1991 for the states in the east central (including both east north central and east south central) division region, and what are their nationwide ranks and values?",
+    "columns": [
+      "state",
+      "rank",
+      "1_quarter",
+      "1_year",
+      "5_year",
+      "since_1991"
+    ],
+    "primary_key": {
+      "state": [
+        "Michigan",
+        "Wisconsin",
+        "Illinois",
+        "Indiana",
+        "Ohio",
+        "Kentucky",
+        "Tennessee",
+        "Mississippi",
+        "Alabama"
+      ]
+    },
+    "base_url": "https://www.fhfa.gov/"
+  },
+  "23": {
+    "query": "What are the house price index changes since 1991 for the states in the west central division (including both west north central and west south central), and what are their nationwide ranks and values?",
+    "columns": [
+      "state",
+      "rank",
+      "1_quarter",
+      "1_year",
+      "5_year",
+      "since_1991"
+    ],
+    "primary_key": {
+      "state": [
+        "North Dakota",
+        "South Dakota",
+        "Minnesota",
+        "Nebraska",
+        "Iowa",
+        "Kansas",
+        "Missouri",
+        "Oklahoma",
+        "Arkansas",
+        "Texas",
+        "Louisiana"
+      ]
+    },
+    "base_url": "https://www.fhfa.gov/"
+  },
+  "24": {
+    "query": "What is the report metadata for the HRS Core report data from 2014 to 2024?",
+    "columns": [
+      "year",
+      "latest_release",
+      "n",
+      "doi",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2020,
+        2018,
+        2016,
+        2014
+      ]
+    },
+    "base_url": "https://hrsdata.isr.umich.edu/"
+  },
+  "25": {
+    "query": "What are the house price index changes since 1991 for the states in the census division (including both mountain census and pacific census), and what are their nationwide ranks and values?",
+    "columns": [
+      "state",
+      "rank",
+      "1_quarter",
+      "1_year",
+      "5_year",
+      "since_1991"
+    ],
+    "primary_key": {
+      "state": [
+        "Hawaii",
+        "Alaska",
+        "Washington",
+        "Oregon",
+        "California",
+        "Montana",
+        "Idaho",
+        "Wyoming",
+        "Nevada",
+        "Utah",
+        "Colorado",
+        "Arizona",
+        "New Mexico"
+      ]
+    },
+    "base_url": "https://www.fhfa.gov/"
+  },
+  "26": {
+    "query": "What is the dataset metadata for economic outlook datasets of different geographic rigions? They are all of world economic outlooks topic.",
+    "columns": [
+      "dataset",
+      "frequency",
+      "topic",
+      "department",
+      "publisher"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Asia and Pacific Regional Economic Outlook (APDREO)",
+        "Middle East and Central Asia Regional Economic Outlook (MCDREO)",
+        "Western Hemisphere Regional Economic Outlook (WHDREO)",
+        "Sub-Saharan Africa Regional Economic Outlook (AFRREO)",
+        "World Economic Outlook (WEO)"
+      ]
+    },
+    "base_url": "https://data.imf.org/"
+  },
+  "27": {
+    "query": "What are the weather measurements in the United States for each of the first 4 months of 2025 with nationwide temperature higher than 30F, according to monitoring data in the monthly climate reports?",
+    "columns": [
+      "month",
+      "temperature_value",
+      "temperature_unit",
+      "precipitation_value",
+      "precipitation_unit"
+    ],
+    "primary_key": {
+      "month": [
+        "February",
+        "March",
+        "April"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "28": {
+    "query": "What is the dataset metadata for datasets related to the environment?",
+    "columns": [
+      "dataset",
+      "geography",
+      "years",
+      "data_sources",
+      "what_s_in_the_dataset_"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Central Air Conditioning Probability",
+        "Land Cover",
+        "Parks",
+        "PRISM Climate",
+        "Polluting Sites",
+        "Weather"
+      ]
+    },
+    "base_url": "https://nanda.isr.umich.edu/"
+  },
+  "29": {
+    "query": "What are the site details for Yemen\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "coordinates__each_site___coordinates_",
+      "property__total_land_area_in_hectares_"
+    ],
+    "primary_key": {
+      "name": [
+        "Old Walled City of Shibam",
+        "Old City of Sana'a",
+        "Historic Town of Zabid",
+        "Socotra Archipelago",
+        "Landmarks of the Ancient Kingdom of Saba, Marib"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  },
+  "30": {
+    "query": "What is the dataset metadata for datasets related to amenities?",
+    "columns": [
+      "dataset",
+      "geography",
+      "years",
+      "data_sources",
+      "what_s_in_the_dataset_"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Training and Vocation Schools",
+        "Essential Businesses",
+        "Arts, Entertainment, and Leisure",
+        "Eating and Drinking Places",
+        "Libraries",
+        "Parks",
+        "Personal Care Services and Laundromats",
+        "Recreational Establishments",
+        "Civic, and Social, and Religious Organizations"
+      ]
+    },
+    "base_url": "https://nanda.isr.umich.edu/"
+  },
+  "31": {
+    "query": "What are the LIHEAP assistance outcomes for the first quarters with individual quarter information in each year before 2025?",
+    "columns": [
+      "year",
+      "obligated_funds",
+      "total_number_of_assisted_households",
+      "restored_home_energy",
+      "prevented_loss_of_home_energy"
+    ],
+    "primary_key": {
+      "year": [
+        2024,
+        2023,
+        2022
+      ]
+    },
+    "base_url": "https://liheap-fy25-data-dashboard-hhs-acf.hub.arcgis.com/"
+  },
+  "32": {
+    "query": "How do SNAP redemption metrics vary across different years in all reports before 2025?",
+    "columns": [
+      "year",
+      "average_number_of_purchase_transactions_per_month_made_with_benefits",
+      "average_spending_per_transaction",
+      "fns_data_sets"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2017,
+        2009,
+        2003
+      ]
+    },
+    "base_url": "https://www.fns.usda.gov/"
+  },
+  "33": {
+    "query": "What is the report metadata for the Freedom of Information Act Annual Reports that were last updated or reviewed from 2023 through before April 2026?",
+    "columns": [
+      "year",
+      "report_link",
+      "relevant_data___excel",
+      "date_last_updated_or_reviewed"
+    ],
+    "primary_key": {
+      "year": [
+        2025,
+        2024,
+        2023
+      ]
+    },
+    "base_url": "https://www.fcc.gov/"
+  },
+  "34": {
+    "query": "What are the program details for each partner country?",
+    "columns": [
+      "country",
+      "donors",
+      "partners",
+      "duration"
+    ],
+    "primary_key": {
+      "country": [
+        "Bangladesh",
+        "China",
+        "Egypt",
+        "Ethiopia",
+        "Ghana",
+        "Kenya",
+        "Malawi",
+        "Myanmar",
+        "Nigeria",
+        "Papua New Guinea",
+        "Rwanda",
+        "Sudan"
+      ]
+    },
+    "base_url": "https://www.ifpri.org/"
+  },
+  "35": {
+    "query": "What is the model metadata for the 3PG impact models in the Inter-Sectoral Impact Model Intercomparison Project (ISIMIP)?",
+    "columns": [
+      "impact_model",
+      "sector",
+      "region",
+      "model_version",
+      "observed_atmospheric_climate_data_sets_used",
+      "was_a_spin_up_performed_"
+    ],
+    "primary_key": {
+      "impact_model": [
+        "3PG",
+        "3PG-Hydro",
+        "3PGN-BW"
+      ]
+    },
+    "base_url": "https://www.isimip.org/"
+  },
+  "36": {
+    "query": "What is the reference information for all EarthStat datasets?",
+    "columns": [
+      "dataset_name",
+      "data_products",
+      "resolution",
+      "citation"
+    ],
+    "primary_key": {
+      "dataset_name": [
+        "Cropland and Pasture Area in 2000",
+        "Harvested Area and Yield for 175 Crops year 2000",
+        "Greenhouse Gas Emissions From Croplands",
+        "Climate Variation Effects on Crop Yields for Maize, Soybean, Rice, and Wheat",
+        "Total Nutrient Balance for 140 Crops",
+        "Carbon Stocks in Potential Natural Vegetation",
+        "Crop Allocation to Food, Feed, Nonfood",
+        "Harvested Area and Yield for 4 Crops (1995-2005)",
+        "Yield Trends and Changes for Maize, Soybean, Rice, and Wheat",
+        "Water Depletion and WaterGap3 Basins",
+        "Yield Gaps and Climate Bins for Major Crops",
+        "Nutrient Application for Major Crops"
+      ]
+    },
+    "base_url": "http://www.earthstat.org/"
+  },
+  "37": {
+    "query": "What is the implementation timeline for the different stages of the research \u201cEvaluation of change in dietary methodology in NDNS rolling programme\u201d from the UK government?",
+    "columns": [
+      "stage",
+      "__documents",
+      "implement_fieldwork_year__",
+      "implement_years"
+    ],
+    "primary_key": {
+      "stage": [
+        1,
+        2,
+        3
+      ]
+    },
+    "base_url": "https://www.gov.uk/"
+  },
+  "38": {
+    "query": "For the different grains, feeds, and fodders commodities, what are their commodity production metrics?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Coarse Grains (excl. corn)",
+        "Milled Grains & Products",
+        "Other Feeds, Meals & Fodders",
+        "Corn",
+        "Hay",
+        "Rice",
+        "Wheat"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "39": {
+    "query": "What are the food product details per 100g for all beef short loin products listed as foundation foods?",
+    "columns": [
+      "name",
+      "data_type",
+      "food_category",
+      "fdc_id",
+      "ndb_number",
+      "fdc_published",
+      "carbohydrates_average_amount",
+      "carbohydrates_unit",
+      "deriv__by",
+      "latest_fdc_sample_id",
+      "latest_acquisition_date",
+      "sample_water_amount",
+      "sample_water_unit"
+    ],
+    "primary_key": {
+      "fdc_id": [
+        100377,
+        13468,
+        13236
+      ]
+    },
+    "base_url": "https://fdc.nal.usda.gov/"
+  },
+  "40": {
+    "query": "What is the dataset metadata for each dataset in the Gravity Data database?",
+    "columns": [
+      "dataset",
+      "reference_document",
+      "person_in_charge",
+      "licence",
+      "dataset_composition"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Gravity",
+        "Language",
+        "TradeProd"
+      ]
+    },
+    "base_url": "https://www.cepii.fr/"
+  },
+  "41": {
+    "query": "What metadata are available for the Global Spatially-Disaggregated Crop Production Statistics from 2000 to 2020?",
+    "columns": [
+      "dataset_version",
+      "subject",
+      "keyword",
+      "production_date",
+      "production_location",
+      "software"
+    ],
+    "primary_key": {
+      "dataset_version": [
+      "SPAM 2000",
+      "SPAM 2005",
+      "SPAM 2010",
+      "SPAM 2017-SSA",
+      "SPAM 2020"
+    ]
+    },
+    "base_url": "https://www.mapspam.info/"
+  },
+  "42": {
+    "query": "What are the coverage details for paleoclimate topic data catalogs in Earthdata catalogs published before 2000?",
+    "columns": [
+      "dataset",
+      "platforms",
+      "spatial_coverage_or_extent",
+      "temporal_coverage_or_extent"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Paleo-periglacial phenomena in Northwestern Europe, Version 1",
+        "Rock glaciers, Western Andes, Chile, Version 1",
+        "Rock glaciers, Prealps, Vaud, Switzerland, Version 1"
+      ]
+    },
+    "base_url": "https://www.earthdata.nasa.gov/"
+  },
+  "43": {
+    "query": "What are the site details for New Zealand\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "coordinates__each_site___coordinates_",
+      "property__total_land_area_in_hectares_"
+    ],
+    "primary_key": {
+      "name": [
+        "Te Wahipounamu \u2013 South West New Zealand",
+        "Tongariro National Park",
+        "New Zealand Sub-Antarctic Islands"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  },
+  "44": {
+    "query": "What is the dataset metadata for the instruments aboard SMAP?",
+    "columns": [
+      "dataset",
+      "spatial_extent",
+      "coordinate_system",
+      "granule_spatial_representation",
+      "number_of_files_granules",
+      "processing_level",
+      "published",
+      "science_keywords"
+    ],
+    "primary_key": {
+      "dataset": [
+        "SMAP L-Band Radar",
+        "SMAP L-Band Radiometer"
+      ]
+    },
+    "base_url": "https://www.earthdata.nasa.gov/"
+  },
+  "45": {
+    "query": "What are the collection details for all NSIDC data collections that use airborne measurements from Antarctica?",
+    "columns": [
+      "data",
+      "parameters",
+      "geographic_coverage",
+      "__data_for_this_collection"
+    ],
+    "primary_key": {
+      "data": [
+        "LVIS: NASA Land, Vegetation and Ice Sensor Facility",
+        "Operation IceBridge",
+        "Soil Moisture Active Passive Data (SMAP)"
+      ]
+    },
+    "base_url": "https://nsidc.org/"
+  },
+  "46": {
+    "query": "What is the spatiotemporal coverage and resolution of datasets in the biodiversity sector?",
+    "columns": [
+      "dataset",
+      "horizontal_coverage",
+      "horizontal_resolution",
+      "vertical_coverage",
+      "vertical_resolution",
+      "temporal_coverage",
+      "temporal_resolution"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Downscaled bioclimatic indicators for selected regions from 1979 to 2018 derived from reanalysis",
+        "Global bioclimatic indicators from 1950 to 2100 derived from climate projections",
+        "Downscaled bioclimatic indicators for selected regions from 1950 to 2100 derived from climate projections",
+        "Global bioclimatic indicators from 1979 to 2018 derived from reanalysis"
+      ]
+    },
+    "base_url": "https://cds.climate.copernicus.eu/"
+  },
+  "47": {
+    "query": "What is the study metadata for the NASA climate impact studies?",
+    "columns": [
+      "dataset",
+      "__data_sources",
+      "latest_data_year",
+      "contact"
+    ],
+    "primary_key": {
+      "dataset": [
+        "AgMIP Climate Forcing Datasets for Agricultural Modeling",
+        "Evolving Fragility of the Global Food System",
+        "Global Fire Weather Database (GFWED)"
+      ]
+    },
+    "base_url": "https://data.giss.nasa.gov/"
+  },
+  "48": {
+    "query": "What are the dataset coverage details for all datasets in the Gridded Climate with CPC in the dataset title?",
+    "columns": [
+      "dataset",
+      "temporal_coverage",
+      "spatial_coverage",
+      "levels"
+    ],
+    "primary_key": {
+      "dataset": [
+        "CPC Daily Blended Outgoing Longwave Radiation (OLR) - 1 degree",
+        "CPC Daily Blended Outgoing Longwave Radiation (OLR) - 2.5 degree",
+        "CPC Global Unified Temperature",
+        "CPC Soil Moisture V2",
+        "CPC Unified Gauge-Based Analysis of Daily Precipitation over CONUS",
+        "CPC Global Unified Gauge-Based Analysis of Daily Precipitation",
+        "CPC Unified Gauge-Based Analysis of Daily Precipitation over CONUS RT at PSD"
+      ]
+    },
+    "base_url": "https://psl.noaa.gov/"
+  },
+  "49": {
+    "query": "What is the dataset metadata for the AVHRR/VIIRS variables for each CDR product listed under the AVHRR/VIIRS FCDR Satellite Data section?",
+    "columns": [
+      "cdr",
+      "principal_investigator",
+      "citation",
+      "period_of_record",
+      "spatial_coverage",
+      "spatial_resolution",
+      "temporal"
+    ],
+    "primary_key": {
+      "cdr": [
+        "AVHRR Radiances - NASA CDR",
+        "PATMOS-x FCDR",
+        "Polar Pathfinder FCDR"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "50": {
+    "query": "What are the report references for all Climate Change Opinion Survey reports published before 2025?",
+    "columns": [
+      "year",
+      "interview_dates",
+      "__interviews",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2023,
+        2022,
+        2021
+      ]
+    },
+    "base_url": "https://ai.meta.com/ai-for-good/"
+  },
+  "51": {
+    "query": "For the LIT Super Sevens Series in the years before 2026, what were the top 3 elite men final standings?",
+    "columns": [
+      "year",
+      "first_place_elite_men_team_final_standings",
+      "first_place_elite_men_series_pts",
+      "second_place_elite_men_team_final_standings",
+      "second_place_elite_men_series_pts",
+      "third_place_elite_men_team_final_standings",
+      "third_place_elite_men_series_pts"
+    ],
+    "primary_key": {
+      "year": [
+        2024,
+        2023,
+        2022
+      ]
+    },
+    "base_url": "https://www.supersevensseries.com/"
+  },
+  "52": {
+    "query": "For the LIT Super Sevens Series across different years before 2026, what are the tournament round venues and dates?",
+    "columns": [
+      "year",
+      "first_round_venue_host_team",
+      "first_round_date",
+      "second_round_venue_host_team",
+      "second_round_date",
+      "third_round_venue_host_team",
+      "third_round_date"
+    ],
+    "primary_key": {
+      "year": [
+        2025,
+        2024,
+        2023
+      ]
+    },
+    "base_url": "https://www.supersevensseries.com/"
+  },
+  "53": {
+    "query": "What are the Rookie of the Year recipient details for each NBA season from the 2010-2011 season to the 2022-2023 season where the recipient had over 10 total 3-pointers in the season?",
+    "columns": [
+      "season",
+      "rookie_of_the_year",
+      "rookie_of_the_year_team_in_the_season",
+      "rookie_of_the_year_games_played_in_the_season",
+      "rookie_of_the_year_3p_totals_in_the_season"
+    ],
+    "primary_key": {
+      "season": [
+        "2011-2012",
+        "2012-2013",
+        "2013-2014",
+        "2014-2015",
+        "2015-2016",
+        "2016-2017",
+        "2018-2019",
+        "2019-2020",
+        "2020-2021",
+        "2021-2022",
+        "2022-2023"
+      ]
+    },
+    "base_url": "https://www.basketball-reference.com/"
+  },
+  "54": {
+    "query": "What are the scoring leader details in the NBA from the 2010-2011 season to the 2022-2023 season for players who had over 100 total 3-pointers in the season?",
+    "columns": [
+      "season",
+      "points_per_game_leader",
+      "points_per_game_leader_team_in_the_season",
+      "points_per_game_leader_games_played_in_the_season",
+      "points_per_game_leader_3p_totals_in_the_season"
+    ],
+    "primary_key": {
+      "season": [
+        "2010-2011",
+        "2011-2012",
+        "2012-2013",
+        "2013-2014",
+        "2015-2016",
+        "2016-2017",
+        "2017-2018",
+        "2018-2019",
+        "2019-2020",
+        "2020-2021"
+      ]
+    },
+    "base_url": "https://www.basketball-reference.com/"
+  },
+  "55": {
+    "query": "What are the rebounds per game leader details in the NBA from the 2010-2011 season to the 2022-2023 season for players who played more than 70 games in the season?",
+    "columns": [
+      "season",
+      "rebounds_per_game_leader",
+      "rebounds_per_game_leader_team_in_the_season",
+      "rebounds_per_game_leader_games_played_in_the_season",
+      "rebounds_per_game_leader_3p_totals_in_the_season"
+    ],
+    "primary_key": {
+      "season": [
+        "2010-2011",
+        "2011-2012",
+        "2012-2013",
+        "2013-2014",
+        "2014-2015",
+        "2015-2016",
+        "2016-2017",
+        "2017-2018",
+        "2018-2019",
+        "2022-2023"
+      ]
+    },
+    "base_url": "https://www.basketball-reference.com/"
+  },
+  "56": {
+    "query": "What are the assists per game leader details in the NBA from the 2010-2011 season to the 2022-2023 season for players who had over 20 3Ps in total in the season?",
+    "columns": [
+      "season",
+      "assists_per_game_leader",
+      "assists_per_game_leader_team_in_the_season",
+      "assists_per_game_leader_games_played_in_the_season",
+      "assists_per_game_leader_3p_totals_in_the_season"
+    ],
+    "primary_key": {
+      "season": [
+        "2010-2011",
+        "2013-2014",
+        "2014-2015",
+        "2015-2016",
+        "2016-2017",
+        "2017-2018",
+        "2018-2019",
+        "2019-2020",
+        "2020-2021",
+        "2021-2022",
+        "2022-2023"
+      ]
+    },
+    "base_url": "https://www.basketball-reference.com/"
+  },
+  "57": {
+    "query": "What is the dataset metadata for datasets related to food?",
+    "columns": [
+      "dataset",
+      "geography",
+      "years",
+      "data_sources",
+      "what_s_in_the_dataset_"
+    ],
+    "primary_key": {
+      "dataset": [
+        "Dollar Stores",
+        "Eating and Drinking Places",
+        "Grocery Stores"
+      ]
+    },
+    "base_url": "https://nanda.isr.umich.edu/"
+  },
+  "58": {
+    "query": "What are the women's solo diving event results across different events at the World Aquatics Championships in 2025?",
+    "columns": [
+      "event",
+      "rank1_name",
+      "rank1_country",
+      "rank1_age",
+      "rank2_name",
+      "rank2_country",
+      "rank2_age",
+      "rank3_name",
+      "rank3_country",
+      "rank3_age"
+    ],
+    "primary_key": {
+      "event": [
+        "1m_springboard",
+        "3m_springboard",
+        "10m_platform"
+      ]
+    },
+    "base_url": "https://www.worldaquatics.com/"
+  },
+  "59": {
+    "query": "What are the men's solo diving event results across different events at the World Aquatics Championships in 2025?",
+    "columns": [
+      "event",
+      "rank1_name",
+      "rank1_country",
+      "rank1_age",
+      "rank2_name",
+      "rank2_country",
+      "rank2_age",
+      "rank3_name",
+      "rank3_country",
+      "rank3_age"
+    ],
+    "primary_key": {
+      "event": [
+        "1m_springboard",
+        "3m_springboard",
+        "10m_platform"
+      ]
+    },
+    "base_url": "https://www.worldaquatics.com/"
+  },
+  "60": {
+    "query": "What are the men's solo freestyle event results across different distances at the World Aquatics Championships in 2025?",
+    "columns": [
+      "distance__m_",
+      "rank1_name",
+      "rank1_lane",
+      "rank1_country",
+      "rank1_age",
+      "rank2_name",
+      "rank2_lane",
+      "rank2_country",
+      "rank2_age",
+      "rank3_name",
+      "rank3_lane",
+      "rank3_country",
+      "rank3_age"
+    ],
+    "primary_key": {
+      "distance__m_": [
+        50,
+        100,
+        200,
+        400,
+        800,
+        1500
+      ]
+    },
+    "base_url": "https://www.worldaquatics.com/"
+  },
+  "61": {
+    "query": "What are the Olympic participation statistics for the Summer Games from 2012 to 2024 that start in July?",
+    "columns": [
+      "summer_game",
+      "date",
+      "__athletes",
+      "__teams",
+      "__events"
+    ],
+    "primary_key": {
+      "summer_game": [
+        "PARIS 2024",
+        "TOKYO 2020",
+        "LONDON 2012"
+      ]
+    },
+    "base_url": "https://www.olympics.com/"
+  },
+  "62": {
+    "query": "What are the Olympic participation statistics for the Olympic Games, both Summer and Winter, from 2018 to 2024 where the number of teams exceeded 100?",
+    "columns": [
+      "game",
+      "date",
+      "__athletes",
+      "__teams",
+      "__events"
+    ],
+    "primary_key": {
+      "game": [
+        "PARIS 2024",
+        "TOKYO 2020"
+      ]
+    },
+    "base_url": "https://www.olympics.com/"
+  },
+  "63": {
+    "query": "For each position in the women's competition at the 2025 Beach Volleyball World Championships, what are the top 3 ranked players' statistics?",
+    "columns": [
+      "role",
+      "rank1_player",
+      "rank1_team",
+      "rank2_player",
+      "rank2_team",
+      "rank3_player",
+      "rank3_team"
+    ],
+    "primary_key": {
+      "role": [
+        "scorer",
+        "attacker",
+        "blocker",
+        "server",
+        "digger"
+      ]
+    },
+    "base_url": "https://en.volleyballworld.com/"
+  },
+  "64": {
+    "query": "For each position in the men's competition at the 2023 Beach Volleyball World Championships, what are the top 3 ranked players' statistics?",
+    "columns": [
+      "role",
+      "rank1_player",
+      "rank1_team",
+      "rank2_player",
+      "rank2_team",
+      "rank3_player",
+      "rank3_team"
+    ],
+    "primary_key": {
+      "role": [
+        "scorer",
+        "attacker",
+        "blocker",
+        "server",
+        "digger"
+      ]
+    },
+    "base_url": "https://en.volleyballworld.com/"
+  },
+  "65": {
+    "query": "For each position in the women's competition at the 2023 Beach Volleyball World Championships, what are the top 3 ranked players' statistics?",
+    "columns": [
+      "role",
+      "rank1_player",
+      "rank1_team",
+      "rank2_player",
+      "rank2_team",
+      "rank3_player",
+      "rank3_team"
+    ],
+    "primary_key": {
+      "role": [
+        "scorer",
+        "attacker",
+        "blocker",
+        "server",
+        "digger"
+      ]
+    },
+    "base_url": "https://en.volleyballworld.com/"
+  },
+  "66": {
+    "query": "What are the married women indicators for all Central Asia countries as of April 2026?",
+    "columns": [
+      "country",
+      "Married women currently using any method of contraception",
+      "Married women currently using any modern method of contraception"
+    ],
+    "primary_key": {
+      "country": [
+        "Kazakhstan",
+        "Kyrgyz Republic",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ]
+    },
+    "base_url": "https://www.dhsprogram.com/"
+  },
+  "67": {
+    "query": "What are the family planning indicators for all Central Asia countries as of April 2026?",
+    "columns": [
+      "country",
+      "Unmet need for family planning",
+      "Demand for family planning satisfied by modern methods"
+    ],
+    "primary_key": {
+      "country": [
+        "Kazakhstan",
+        "Kyrgyz Republic",
+        "Tajikistan",
+        "Turkmenistan",
+        "Uzbekistan"
+      ]
+    },
+    "base_url": "https://www.dhsprogram.com/"
+  },
+  "68": {
+    "query": "What is the report metadata for the CAMS report data from 2014 to 2024?",
+    "columns": [
+      "year",
+      "latest_release",
+      "n",
+      "doi",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2023,
+        2021,
+        2019,
+        2017,
+        2015
+      ]
+    },
+    "base_url": "https://hrsdata.isr.umich.edu/"
+  },
+  "69": {
+    "query": "What is the report metadata for the Internet Survey data across different years?",
+    "columns": [
+      "year",
+      "latest_release",
+      "n",
+      "doi",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2003,
+        2006,
+        2007,
+        2009,
+        2011,
+        2013
+      ]
+    },
+    "base_url": "https://hrsdata.isr.umich.edu/"
+  },
+  "70": {
+    "query": "What are the womens freestyle swimming records in England for different distances?",
+    "columns": [
+      "distance__m_",
+      "long_course_meters_time",
+      "long_course_meters_name",
+      "short_course_meters_time",
+      "short_course_meters_name"
+    ],
+    "primary_key": {
+      "distance__m_": [
+        50,
+        100,
+        200,
+        400,
+        800,
+        1500
+      ]
+    },
+    "base_url": "https://www.swimcloud.com/"
+  },
+  "71": {
+    "query": "What statistics are reported finance companies\u2019 new car loan terms?",
+    "columns": [
+      "metrics",
+      2024,
+      2019,
+      2014
+    ],
+    "primary_key": {
+      "metrics": [
+        "Interest rates (percent)",
+        "Maturity (months)",
+        "Amount financed (dollars)"
+      ]
+    },
+    "base_url": "https://www.federalreserve.gov/"
+  },
+  "72": {
+    "query": "What statistics are reported finance companies\u2019 used car loan terms?",
+    "columns": [
+      "metrics",
+      2024,
+      2019,
+      2014
+    ],
+    "primary_key": {
+      "metrics": [
+        "Interest rates (percent)",
+        "Maturity (months)",
+        "Amount financed (dollars)"
+      ]
+    },
+    "base_url": "https://www.federalreserve.gov/"
+  },
+  "73": {
+    "query": "What category statistics are reported finance companies\u2019 total percent change?",
+    "columns": [
+      "metrics",
+      2024,
+      2019,
+      2014
+    ],
+    "primary_key": {
+      "metrics": [
+        "Consumer",
+        "Real estate",
+        "Business"
+      ]
+    },
+    "base_url": "https://www.federalreserve.gov/"
+  },
+  "74": {
+    "query": "What is the metadata for Sweden\u2019s \u201cfarm economics survey\u201d, part of the agricultural survey series, with date published between 2016 and 2020?",
+    "columns": [
+      "title",
+      "urn",
+      "issn",
+      "date_published"
+    ],
+    "primary_key": {
+      "title": [
+      "The Farm economics survey 2018",
+      "The Farm economics survey 2017",
+      "The Farm economics survey 2016",
+      "The Farm economics survey 2016, preliminary statistics",
+      "The Farm economics survey 2015 Final statistics",
+      "The Farm economics survey 2015, preliminary statistics",
+      "The Farm economics survey 2014, final statistics"
+    ]
+    },
+    "base_url": "https://www.scb.se/en/"
+  },
+  "75": {
+    "query": "What is the metadata for Sweden\u2019s \u201cproduction of commodities and industrial services\u201d in the business production series with date published between 2019 and 2023?",
+    "columns": [
+      "year",
+      "urn",
+      "issn",
+      "date_published"
+    ],
+    "primary_key": {
+      "year": [
+        2021,
+        2020,
+        2019,
+        2018,
+        2017
+      ]
+    },
+    "base_url": "https://www.scb.se/en/"
+  },
+  "76": {
+    "query": "What are the weather measurements in the United States for each of the first 6 months of 2024, according to monitoring data, where the temperature is higher than 45F?",
+    "columns": [
+      "month",
+      "temperature_value",
+      "temperature_unit",
+      "precipitation_value",
+      "precipitation_unit"
+    ],
+    "primary_key": {
+      "month": [
+        "April",
+        "May",
+        "June"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "77": {
+    "query": "What are the weather measurements in the United States for each of the first 6 months of 2023, according to monitoring data, where precipitation was higher than 2 inches?",
+    "columns": [
+      "month",
+      "temperature_value",
+      "temperature_unit",
+      "precipitation_value",
+      "precipitation_unit"
+    ],
+    "primary_key": {
+      "month": [
+        "January",
+        "March",
+        "April",
+        "May",
+        "June"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "78": {
+    "query": "What are the wildfire activity metrics for the United States in each of the first 6 months of 2025, according to monitoring data, where the number of fires was lower than 10000?",
+    "columns": [
+      "month",
+      "number_of_fires",
+      "number_of_fires_rank__1___most_fires_",
+      "acres_burned",
+      "acres_burned_rank__1___most_acres_burned_"
+    ],
+    "primary_key": {
+      "month": [
+        "January",
+        "February",
+        "April",
+        "May",
+        "June"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "79": {
+    "query": "What are the wildfire activity metrics for the United States in each of the first 6 months of 2024, according to monitoring data, where the number of fires was higher than 1000?",
+    "columns": [
+      "month",
+      "number_of_fires",
+      "number_of_fires_rank__1___most_fires_",
+      "acres_burned",
+      "acres_burned_rank__1___most_acres_burned_"
+    ],
+    "primary_key": {
+      "month": [
+        "February",
+        "April",
+        "May",
+        "June"
+      ]
+    },
+    "base_url": "https://www.ncei.noaa.gov/"
+  },
+  "80": {
+    "query": "What are the LIHEAP assistance outcomes for the second quarter in each year before 2025?",
+    "columns": [
+      "year",
+      "obligated_funds",
+      "total_number_of_assisted_households",
+      "restored_home_energy",
+      "prevented_loss_of_home_energy"
+    ],
+    "primary_key": {
+      "year": [
+        2024,
+        2023,
+        2022,
+        2021
+      ]
+    },
+    "base_url": "https://liheap-fy25-data-dashboard-hhs-acf.hub.arcgis.com/"
+  },
+  "81": {
+    "query": "What are the LIHEAP assistance outcomes in the fourth quarters in each year before 2025?",
+    "columns": [
+      "year",
+      "obligated_funds",
+      "total_number_of_assisted_households",
+      "restored_home_energy",
+      "prevented_loss_of_home_energy"
+    ],
+    "primary_key": {
+      "year": [
+        2024,
+        2023,
+        2022,
+        2021
+      ]
+    },
+    "base_url": "https://liheap-fy24-data-dashboard-hhs-acf.hub.arcgis.com/"
+  },
+  "82": {
+    "query": "What is the report metadata for the Employer-Sponsored Pension Wealth from Current Jobs data across different years?",
+    "columns": [
+      "year",
+      "latest_release",
+      "n",
+      "doi",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2004,
+        2010,
+        2016
+      ]
+    },
+    "base_url": "https://hrsdata.isr.umich.edu/"
+  },
+  "83": {
+    "query": "What are the SNAP redemption metrics for the four most recent years before 2025?",
+    "columns": [
+      "year",
+      "percentage_of_benefits_redeemed_by_the_end_of_the_benefit_month",
+      "average_spending_per_transaction",
+      "fns_data_sets"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2017,
+        2009,
+        2003
+      ]
+    },
+    "base_url": "https://www.fns.usda.gov/"
+  },
+  "84": {
+    "query": "What are the redemption metrics for SNAP users in the four years leading up to 2025?",
+    "columns": [
+      "year",
+      "highest_number_of_transactions_category",
+      "average_spending_per_transaction",
+      "fns_data_sets"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2017,
+        2009,
+        2003
+      ]
+    },
+    "base_url": "https://www.fns.usda.gov/"
+  },
+  "85": {
+    "query": "What are the SNAP redemption metrics for the four years leading up to 2025?",
+    "columns": [
+      "year",
+      "percentage_of_households_with_at_least_one_month_not_using_their_monthly_benefit",
+      "average_spending_per_transaction",
+      "fns_data_sets"
+    ],
+    "primary_key": {
+      "year": [
+        2022,
+        2017,
+        2009,
+        2003
+      ]
+    },
+    "base_url": "https://www.fns.usda.gov/"
+  },
+  "86": {
+    "query": "What is the report metadata for Climate Change Opinion Survey reports from 2021-2023 with more than 100 areas?",
+    "columns": [
+      "year",
+      "__areas",
+      "__interviews",
+      "citation"
+    ],
+    "primary_key": {
+      "year": [
+        2023,
+        2022
+      ]
+    },
+    "base_url": "https://ai.meta.com/ai-for-good/"
+  },
+  "87": {
+    "query": "What are the commodity production metrics for different dairy, livestock, and poultry commodities?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Beef & Beef Products",
+        "Dairy Products",
+        "Eggs & Products",
+        "Hides & Skins",
+        "Live Animals",
+        "Pork & Pork Products",
+        "Poultry Meat & Prods. (excl. eggs)"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "88": {
+    "query": "What are the commodity production metrics for different processed food products?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Baked Goods",
+        "Beer",
+        "Chocolate & Cocoa Products",
+        "Condiments & Sauces",
+        "Confectionery",
+        "Dairy Products",
+        "Distilled Spirits",
+        "Dog & Cat Food",
+        "Food Preparations",
+        "Non-Alcoholic Bev. (excl. juices)",
+        "Processed Fruit",
+        "Processed Vegetables",
+        "Wine & Related Products"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "89": {
+    "query": "What are the collection details for all NSIDC data collections that use ground-based measurements in North America?",
+    "columns": [
+      "data",
+      "parameters",
+      "geographic_coverage",
+      "__data_for_this_collection"
+    ],
+    "primary_key": {
+      "data": [
+        "AMSR-E",
+        "Cold Land Processes Field Experiment (CLPX)",
+        "NASA SnowEx",
+        "Soil Moisture Active Passive Data (SMAP)"
+      ]
+    },
+    "base_url": "https://nsidc.org/"
+  },
+  "90": {
+    "query": "What are the collection details for all NSIDC data collections that use satellite measurements of ice sheets in Antarctica?",
+    "columns": [
+      "data",
+      "parameters",
+      "geographic_coverage",
+      "__data_for_this_collection"
+    ],
+    "primary_key": {
+      "data": [
+        "GLIMS: Global Land Ice Measurements from Space",
+        "ICESat-2",
+        "ICESat-GLAS",
+        "MEaSUREs"
+      ]
+    },
+    "base_url": "https://nsidc.org/"
+  },
+  "91": {
+    "query": "What are the World Heritage site details for Belarus\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "property__hectares_",
+      "date_of_inscription"
+    ],
+    "primary_key": {
+      "name": [
+        "Bia\u0142owie\u017ca Forest",
+        "Mir Castle Complex",
+        "Architectural, Residential and Cultural Complex of the Radziwill Family at Nesvizh",
+        "Struve Geodetic Arc"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  },
+  "92": {
+    "query": "For different fruit and vegetable commodities, what are their commodity production metrics?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Fresh Fruit",
+        "Fresh Vegetables",
+        "Fruit & Vegetable Juices",
+        "Processed Fruit",
+        "Processed Vegetables"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "93": {
+    "query": "What are the commodity production metrics for different oilseeds commodities in 2025?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Soybean Meal",
+        "Soybean Oil",
+        "Soybeans",
+        "Vegetable Oils (excl. soybean)",
+        "Oilseeds (excl. soybean)"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "94": {
+    "query": "For different wine, beer, and spirits commodities, what are their commodity production metrics?",
+    "columns": [
+      "commodity",
+      "total_export_value_2025",
+      "total_volumes_millions_2025",
+      "3_year_average_2025",
+      "rank_1st_market_exports_in_2025",
+      "rank_1st_market_exports_in_2025_total_values"
+    ],
+    "primary_key": {
+      "commodity": [
+        "Beer",
+        "Distilled Spirits",
+        "Wine & Related Products"
+      ]
+    },
+    "base_url": "https://www.fas.usda.gov/"
+  },
+  "95": {
+    "query": "What is the nutrient composition per 100g for all beef short loin products classified as foundation foods?",
+    "columns": [
+      "name",
+      "average_water_amount",
+      "average_water_amount_unit",
+      "average_nitrogen_amount",
+      "average_nitrogen_amount_unit",
+      "average_protein_amount",
+      "average_protein_amount_unit"
+    ],
+    "primary_key": {
+      "name": [
+        "Beef, short loin (NY strip steak), raw",
+        "Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8'' fat, select, raw",
+        "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8'' fat, choice, cooked, grilled"
+      ]
+    },
+    "base_url": "https://fdc.nal.usda.gov/"
+  },
+  "96": {
+    "query": "What is the mineral content per 100g for all beef short loin products in Foundation Foods?",
+    "columns": [
+      "name",
+      "average_calcium_amount",
+      "average_calcium_amount_unit",
+      "average_iron_amount",
+      "average_iron_amount_unit",
+      "average_magnesium_amount",
+      "average_magnesium_amount_unit"
+    ],
+    "primary_key": {
+      "fdc_id": [
+        2727572,
+        746762,
+        746763
+      ]
+    },
+    "base_url": "https://fdc.nal.usda.gov/"
+  },
+  "97": {
+    "query": "What is the dataset metadata for datasets in the International trade database?",
+    "columns": [
+      "dataset",
+      "reference_document",
+      "person_in_charge",
+      "licence",
+      "dataset_composition"
+    ],
+    "primary_key": {
+      "dataset": [
+        "AVEs-Services",
+        "BACI",
+        "CHELEM",
+        "MAcMap-HS6",
+        "Product Level Trade Elasticities",
+        "Trade Unit Values",
+        "Trade-Volume",
+        "TRADHIST"
+      ]
+    },
+    "base_url": "https://www.cepii.fr/"
+  },
+  "98": {
+    "query": "What is the dataset metadata for datasets in the Indicators database?",
+    "columns": [
+      "dataset",
+      "reference_document",
+      "person_in_charge",
+      "licence"
+    ],
+    "primary_key": {
+      "dataset": [
+        "GeoDep",
+        "IntenSE",
+        "World Trade Flows Characterization"
+      ]
+    },
+    "base_url": "https://www.cepii.fr/"
+  },
+  "99": {
+    "query": "What is the dataset metadata for datasets in the Macroeconomics database?",
+    "columns": [
+      "dataset",
+      "reference_document",
+      "person_in_charge",
+      "licence"
+    ],
+    "primary_key": {
+      "dataset": [
+        "EconMap",
+        "EQCHANGE",
+        "Institutional Profiles",
+        "RPROD"
+      ]
+    },
+    "base_url": "https://www.cepii.fr/"
+  },
+  "100": {
+    "query": "What are the UNESCO site documentation and property details for Albania\u2019s UNESCO World Heritage sites?",
+    "columns": [
+      "name",
+      "latest_document_year",
+      "latest_document_title",
+      "property__hectares_",
+      "date_of_inscription"
+    ],
+    "primary_key": {
+      "name": [
+        "Natural and Cultural Heritage of the Ohrid region",
+        "Butrint",
+        "Historic Centres of Berat and Gjirokastra",
+        "Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe"
+      ]
+    },
+    "base_url": "https://whc.unesco.org/"
+  }
+}
