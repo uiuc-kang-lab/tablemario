@@ -467,8 +467,8 @@ Decision rules:
 If THIS page contains the dataset column/field names (e.g., data dictionary, codebook, table headers, variable list, or a downloadable file with headers):
 - Set `res` to a PYTHON DICT with exactly:
     res["attributes"] = [list of all column/field name strings]
-    res["primary_key"] = {{primary_key_name: [list of relevant key values mentioned in the query]}}
-- The primary_key should be the main identifier dimension (e.g., year, id, country) and its values should match those asked about in the query.
+    res["primary_key"] = {{key_column_name: [the specific key values relevant to the query]}}
+- The primary_key should be the main identifier dimension (e.g., year, id, country), mapped to the specific values relevant to the query.
 - Infer the primary_key name and values from the query context and page content.
 
 2) Answer NOT on this page, but page may lead elsewhere
@@ -485,8 +485,8 @@ Output format requirements (STRICT):
 Example output 1 (schema found):
 ```python
 res = {{
-    "attributes": ["year", "total_expenditure", "num_participants", "avg_benefit_per_person"],
-    "primary_key": {{"year": [2022, 2017, 2009, 2003]}}
+    "attributes": ["col1", "col2", "col3"],
+    "primary_key": {{"key_name": ["value1", "value2", "value3"]}}
 }}
 ```
 Example output 2 (continue exploration):

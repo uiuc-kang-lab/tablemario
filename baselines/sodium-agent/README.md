@@ -1,6 +1,6 @@
 # 🤖 Sodium-Agent
 
-[SodiumBench](https://github.com/uiuc-kang-lab/sodium-open-web-data) ATP-BFS agent adapted for SpecTaBench, using `gpt-5.4-2026-03-05`. Performs a BFS over the portal to discover both attributes and primary-key values in a single end-to-end run.
+SodiumBench ATP-BFS agent adapted for SpecTaBench, using `gpt-5.4-2026-03-05`. Performs a BFS over the portal to discover both attributes and primary-key values in a single end-to-end run.
 
 ## 🛠️ Setup
 

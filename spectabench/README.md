@@ -6,7 +6,7 @@ A benchmark of 100 real research queries paired with ground-truth table specific
 
 ![SpecTaBench curation pipeline](assets/curation_pipeline.png)
 
-The six-step pipeline turns each [SodiumBench](https://github.com/uiuc-kang-lab/sodium-open-web-data) query into a SpecTaBench query.
+The six-step pipeline turns each SodiumBench query into a SpecTaBench query.
 
 | Step | Module | Purpose |
 |---|---|---|

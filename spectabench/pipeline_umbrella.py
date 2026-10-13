@@ -17,7 +17,7 @@ from openai import OpenAI
 
 MODEL = "gpt-5.4-2026-03-05"
 
-QUERIES_PATH = "/Users/chuxuanhu/Documents/SchemaGen/sodium/sodium-bench/queries.json"
+QUERIES_PATH = Path(__file__).parent.parent / "sodium" / "sodium-bench" / "queries.json"
 SCHEMA_DIR = Path(__file__).parent.parent / "sodium" / "sodium-bench" / "schema"
 OUTPUT_PATH = Path(__file__).parent / "queries_umbrella_term.json"
 
